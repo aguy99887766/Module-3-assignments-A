@@ -5,7 +5,13 @@
 #include <sstream>
 #include <vector>
 #include <limits>
+/*
+Date: 11/11/25
 
+NOTE: Assume anything thats too repeative is made with AI to reduce the chance of an error.
+(e.g setters & getters)
+
+*/
 template <typename T, size_t N>
 bool findItem(T value, const T (&neededArr)[N]) {
     /*
